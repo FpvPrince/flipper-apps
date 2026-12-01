@@ -21,6 +21,8 @@
 ## 🪪 Card Insight
 Определяет тип карты и объясняет риски: MIFARE Classic (старое шифрование Crypto1, проверка заводских ключей на первых секторах), Ultralight / NTAG, DESFire, MIFARE Plus, банковские и другие смарт-карты, ISO 15693, а также брелоки 125 кГц (EM4100, HID и другие). Показывает, меняется ли UID при каждом касании (защита от слежки) или он постоянный.
 
+Для MIFARE Classic приложение пробует только четыре общеизвестных заводских ключа на двух первых секторах. Оно ничего не перебирает, не читает содержимое секторов и ничего не сохраняет.
+
 `<` `>` переключают NFC и 125 кГц, `OK` сканирует заново.
 
 ## 📡 Jam Watch
@@ -52,7 +54,7 @@ Three open-source Flipper Zero apps: a game and two defensive tools. All of them
 > ⚖️ Use only with your own cards, fobs and car.
 
 - 🐉 **Rune Keeper**: raise a dragon (egg → elder) on runes forged from your own NFC cards and 125 kHz fobs. Timing-based hunts, a boss every 5th floor. Only a salted hash of the card ID is stored.
-- 🪪 **Card Insight**: tap your card and see in plain words what it reveals and how easy it is to clone (Crypto1, factory keys, random vs fixed UID, 125 kHz tags).
+- 🪪 **Card Insight**: tap your card and see in plain words what it reveals and how easy it is to clone (Crypto1, factory keys, random vs fixed UID, 125 kHz tags). For MIFARE Classic it only tries four well-known factory keys on the first two sectors: no brute force, no sector dumps, nothing is stored.
 - 📡 **Jam Watch**: receive-only RSSI monitor for 315/433/868 MHz that alarms when the band stays flooded for more than 3 seconds, which is a typical sign of a car-key jammer.
 
 Install: copy the `.fap` from [releases](releases) to your Flipper's SD card with qFlipper. Built for the official firmware (API 88.2). Tested on a real Flipper Zero running Unleashed (unlshd-081).

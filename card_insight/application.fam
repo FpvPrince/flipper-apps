@@ -8,7 +8,7 @@ App(
     fap_category="NFC",
     fap_version="1.0",
     fap_icon="icon.png",
-    fap_author="Data Diver",
-    fap_weburl="https://github.com/datadiver-ru/flipper-apps",
+    fap_author="ISHARADJA",
+    fap_weburl="https://github.com/FpvPrince/flipper-apps",
     fap_description="Hold your own card to Flipper and see, in plain words, what it reveals and how easy it is to copy. Read-only: nothing is saved, written or emulated.",
 )
