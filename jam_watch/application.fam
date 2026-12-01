@@ -1,0 +1,14 @@
+App(
+    appid="jam_watch",
+    name="Jam Watch",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="jam_watch_app",
+    requires=["gui"],
+    stack_size=2 * 1024,
+    fap_category="Sub-GHz",
+    fap_version="1.0",
+    fap_icon="icon.png",
+    fap_author="Data Diver",
+    fap_weburl="https://github.com/datadiver-ru/flipper-apps",
+    fap_description="Warns you when someone jams the car-key bands (315/433/868 MHz) near you. Receive-only: it only measures signal strength and never transmits.",
+)

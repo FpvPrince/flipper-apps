@@ -1,0 +1,14 @@
+App(
+    appid="rune_keeper",
+    name="Rune Keeper",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="rune_keeper_app",
+    requires=["gui", "storage"],
+    stack_size=4 * 1024,
+    fap_category="Games",
+    fap_version="1.0",
+    fap_icon="icon.png",
+    fap_author="Data Diver",
+    fap_weburl="https://github.com/datadiver-ru/flipper-apps",
+    fap_description="Raise a dragon on runes. Touch your own NFC cards and 125 kHz fobs to forge runes, feed your dragon and hunt the Baron's monsters. Only a hash of the card ID is stored.",
+)

@@ -1,0 +1,5 @@
+dist/
+.vscode/
+.ufbt/
+*.elf
+__pycache__/

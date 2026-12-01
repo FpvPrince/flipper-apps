@@ -1,0 +1,14 @@
+App(
+    appid="card_insight",
+    name="Card Insight",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="card_insight_app",
+    requires=["gui"],
+    stack_size=4 * 1024,
+    fap_category="NFC",
+    fap_version="1.0",
+    fap_icon="icon.png",
+    fap_author="Data Diver",
+    fap_weburl="https://github.com/datadiver-ru/flipper-apps",
+    fap_description="Hold your own card to Flipper and see, in plain words, what it reveals and how easy it is to copy. Read-only: nothing is saved, written or emulated.",
+)
